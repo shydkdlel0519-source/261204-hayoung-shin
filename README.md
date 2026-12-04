@@ -1,19 +1,19 @@
-# :earth_americas: GDP dashboard template
+# 규칙 탐험대
 
-A simple Streamlit app showing the GDP of different countries in the world.
+초등학교 2학년 학생이 덧셈·뺄셈·곱셈표, 색칠하기, 도형과 색깔 배열, 교통수단 출발 시각표의 규칙을 찾아보는 Streamlit 연습 앱입니다. 나만의 규칙 문제를 만들어 복사하거나 파일로 내려받아 친구와 나눌 수도 있어요.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+## 실행 방법
 
-### How to run it on your own machine
+필요한 패키지가 설치되어 있지 않다면 먼저 실행합니다.
 
-1. Install the requirements
+```bash
+python -m pip install -r requirements.txt
+```
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+그다음 Codespaces 터미널에서 앱을 실행합니다.
 
-2. Run the app
+```bash
+python -m streamlit run streamlit_app.py
+```
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+왼쪽 메뉴에서 활동을 선택하고, 문제를 푼 뒤 **정답 확인**을 누르세요. 맞히면 다음 문제가 나오고, 틀리면 힌트를 보고 다시 도전할 수 있습니다. 처음에는 쉬운 문제부터 나오며, 같은 활동에서 두 문제를 연속으로 맞히면 다음 문제가 조금씩 어려워집니다. 출발 시각은 한 열로 세로로 나열된 표에서 확인합니다.
